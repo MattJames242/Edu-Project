@@ -1,0 +1,238 @@
+outcome,group,year,wv,n,value
+ks2_maths_score,Opportunity Areas (6),2015/16,2103127.0,20579.0,102.2
+ks2_maths_score,Opportunity Areas (6),2016/17,2166214.0,20946.0,103.42
+ks2_maths_score,Opportunity Areas (6),2017/18,2254736.0,21745.0,103.69
+ks2_maths_score,Opportunity Areas (6),2018/19,2368628.0,22663.0,104.52
+ks2_maths_score,Opportunity Areas (6),2021/22,2353399.0,22869.0,102.91
+ks2_maths_score,Opportunity Areas (6),2022/23,2373324.0,22968.0,103.33
+ks2_maths_score,Opportunity Areas (6),2023/24,2375134.0,22914.0,103.65
+ks2_maths_score,Opportunity Areas (6),2024/25,2369574.0,22814.0,103.86
+ks2_maths_score,Opportunity Areas (6),2025/26,2338681.0,22433.0,104.25
+ks2_maths_score,Other LAs,2015/16,42966563.0,416226.0,103.23
+ks2_maths_score,Other LAs,2016/17,44341116.0,424687.0,104.41
+ks2_maths_score,Other LAs,2017/18,46062887.0,440479.0,104.57
+ks2_maths_score,Other LAs,2018/19,48222885.0,458147.0,105.26
+ks2_maths_score,Other LAs,2021/22,48686032.0,467853.0,104.06
+ks2_maths_score,Other LAs,2022/23,49303900.0,471964.0,104.47
+ks2_maths_score,Other LAs,2023/24,48308927.0,461781.0,104.61
+ks2_maths_score,Other LAs,2024/25,47780963.0,455066.0,105.0
+ks2_maths_score,Other LAs,2025/26,48675106.0,462573.0,105.23
+ks2_maths_score,Similar LAs,2015/16,9180020.0,89233.0,102.88
+ks2_maths_score,Similar LAs,2016/17,9621805.0,92534.0,103.98
+ks2_maths_score,Similar LAs,2017/18,9905909.0,95088.0,104.18
+ks2_maths_score,Similar LAs,2018/19,10398859.0,99233.0,104.79
+ks2_maths_score,Similar LAs,2021/22,10537709.0,101943.0,103.37
+ks2_maths_score,Similar LAs,2022/23,10770796.0,103746.0,103.82
+ks2_maths_score,Similar LAs,2023/24,10634885.0,102284.0,103.97
+ks2_maths_score,Similar LAs,2024/25,10467462.0,100263.0,104.4
+ks2_maths_score,Similar LAs,2025/26,9480093.0,90619.0,104.61
+ks2_read_score,Opportunity Areas (6),2015/16,2055362.0,20372.0,100.89
+ks2_read_score,Opportunity Areas (6),2016/17,2135212.0,20801.0,102.65
+ks2_read_score,Opportunity Areas (6),2017/18,2250231.0,21663.0,103.87
+ks2_read_score,Opportunity Areas (6),2018/19,2336902.0,22607.0,103.37
+ks2_read_score,Opportunity Areas (6),2021/22,2372824.0,22851.0,103.84
+ks2_read_score,Opportunity Areas (6),2022/23,2374626.0,22874.0,103.81
+ks2_read_score,Opportunity Areas (6),2023/24,2375460.0,22814.0,104.12
+ks2_read_score,Opportunity Areas (6),2024/25,2374821.0,22740.0,104.43
+ks2_read_score,Opportunity Areas (6),2025/26,2343679.0,22370.0,104.77
+ks2_read_score,Other LAs,2015/16,42585625.0,413789.0,102.92
+ks2_read_score,Other LAs,2016/17,44246482.0,423556.0,104.46
+ks2_read_score,Other LAs,2017/18,46327144.0,439922.0,105.31
+ks2_read_score,Other LAs,2018/19,47884132.0,457376.0,104.69
+ks2_read_score,Other LAs,2021/22,49092851.0,467453.0,105.02
+ks2_read_score,Other LAs,2022/23,49580736.0,470530.0,105.37
+ks2_read_score,Other LAs,2023/24,48624700.0,460841.0,105.51
+ks2_read_score,Other LAs,2024/25,48066734.0,453930.0,105.89
+ks2_read_score,Other LAs,2025/26,48928045.0,461618.0,105.99
+ks2_read_score,Similar LAs,2015/16,9032363.0,88594.0,101.95
+ks2_read_score,Similar LAs,2016/17,9537395.0,92230.0,103.41
+ks2_read_score,Similar LAs,2017/18,9927714.0,94933.0,104.58
+ks2_read_score,Similar LAs,2018/19,10288570.0,99021.0,103.9
+ks2_read_score,Similar LAs,2021/22,10638285.0,101873.0,104.43
+ks2_read_score,Similar LAs,2022/23,10823030.0,103507.0,104.56
+ks2_read_score,Similar LAs,2023/24,10688440.0,102079.0,104.71
+ks2_read_score,Similar LAs,2024/25,10513837.0,99954.0,105.19
+ks2_read_score,Similar LAs,2025/26,9523420.0,90440.0,105.3
+ks2_rwm,Opportunity Areas (6),2015/16,1002400.0,21418.0,46.8
+ks2_rwm,Opportunity Areas (6),2016/17,1226000.0,21734.0,56.41
+ks2_rwm,Opportunity Areas (6),2017/18,1361800.0,22464.0,60.62
+ks2_rwm,Opportunity Areas (6),2018/19,1453200.0,23453.0,61.96
+ks2_rwm,Opportunity Areas (6),2021/22,1324800.0,24040.0,55.11
+ks2_rwm,Opportunity Areas (6),2022/23,1336600.0,23976.0,55.75
+ks2_rwm,Opportunity Areas (6),2023/24,1380500.0,24005.0,57.51
+ks2_rwm,Opportunity Areas (6),2024/25,1422000.0,23976.0,59.31
+ks2_rwm,Opportunity Areas (6),2025/26,1450700.0,23580.0,61.52
+ks2_rwm,Other LAs,2015/16,23494900.0,428494.0,54.83
+ks2_rwm,Other LAs,2016/17,27388300.0,437629.0,62.58
+ks2_rwm,Other LAs,2017/18,29788400.0,453885.0,65.63
+ks2_rwm,Other LAs,2018/19,31233900.0,471666.0,66.22
+ks2_rwm,Other LAs,2021/22,29232500.0,487136.0,60.01
+ks2_rwm,Other LAs,2022/23,29893800.0,491252.0,60.85
+ks2_rwm,Other LAs,2023/24,29942900.0,482325.0,62.08
+ks2_rwm,Other LAs,2024/25,30244200.0,475318.0,63.63
+ks2_rwm,Other LAs,2025/26,31287400.0,484474.0,64.58
+ks2_rwm,Similar LAs,2015/16,4800800.0,92547.0,51.87
+ks2_rwm,Similar LAs,2016/17,5725200.0,95755.0,59.79
+ks2_rwm,Similar LAs,2017/18,6246200.0,98548.0,63.38
+ks2_rwm,Similar LAs,2018/19,6537100.0,102725.0,63.64
+ks2_rwm,Similar LAs,2021/22,6103600.0,107180.0,56.95
+ks2_rwm,Similar LAs,2022/23,6311200.0,108620.0,58.1
+ks2_rwm,Similar LAs,2023/24,6391900.0,107474.0,59.47
+ks2_rwm,Similar LAs,2024/25,6462700.0,105558.0,61.22
+ks2_rwm,Similar LAs,2025/26,5986100.0,95717.0,62.54
+phonics_all,Opportunity Areas (6),2011/12,1186000.0,21716.0,54.61
+phonics_all,Opportunity Areas (6),2012/13,1427100.0,22259.0,64.11
+phonics_all,Opportunity Areas (6),2013/14,1644600.0,23492.0,70.01
+phonics_all,Opportunity Areas (6),2014/15,1712300.0,23381.0,73.23
+phonics_all,Opportunity Areas (6),2015/16,1858600.0,23733.0,78.31
+phonics_all,Opportunity Areas (6),2016/17,1890700.0,23959.0,78.91
+phonics_all,Opportunity Areas (6),2017/18,1888900.0,23606.0,80.02
+phonics_all,Opportunity Areas (6),2018/19,1886300.0,23464.0,80.39
+phonics_all,Opportunity Areas (6),2021/22,1684900.0,22935.0,73.46
+phonics_all,Opportunity Areas (6),2022/23,1747300.0,22615.0,77.26
+phonics_all,Opportunity Areas (6),2023/24,1723700.0,22116.0,77.94
+phonics_all,Opportunity Areas (6),2024/25,1719700.0,22134.0,77.69
+phonics_all,Opportunity Areas (6),2025/26,1679600.0,21199.0,79.23
+phonics_all,Other LAs,2011/12,25633700.0,438081.0,58.51
+phonics_all,Other LAs,2012/13,31706500.0,453582.0,69.9
+phonics_all,Other LAs,2013/14,35425900.0,472727.0,74.94
+phonics_all,Other LAs,2014/15,36527000.0,471460.0,77.48
+phonics_all,Other LAs,2015/16,39074200.0,482091.0,81.05
+phonics_all,Other LAs,2016/17,40116500.0,490700.0,81.75
+phonics_all,Other LAs,2017/18,40720100.0,490263.0,83.06
+phonics_all,Other LAs,2018/19,39386000.0,478310.0,82.34
+phonics_all,Other LAs,2021/22,35800000.0,470338.0,76.12
+phonics_all,Other LAs,2022/23,37077900.0,467167.0,79.37
+phonics_all,Other LAs,2023/24,37174400.0,459829.0,80.84
+phonics_all,Other LAs,2024/25,36022300.0,447637.0,80.47
+phonics_all,Other LAs,2025/26,36283100.0,440083.0,82.45
+phonics_all,Similar LAs,2011/12,5394100.0,94763.0,56.92
+phonics_all,Similar LAs,2012/13,6583700.0,97520.0,67.51
+phonics_all,Similar LAs,2013/14,7385300.0,101835.0,72.52
+phonics_all,Similar LAs,2014/15,7660500.0,102002.0,75.1
+phonics_all,Similar LAs,2015/16,8261000.0,104294.0,79.21
+phonics_all,Similar LAs,2016/17,8511900.0,107148.0,79.44
+phonics_all,Similar LAs,2017/18,8726100.0,107770.0,80.97
+phonics_all,Similar LAs,2018/19,8482000.0,105628.0,80.3
+phonics_all,Similar LAs,2021/22,7620300.0,103546.0,73.59
+phonics_all,Similar LAs,2022/23,7940800.0,102694.0,77.32
+phonics_all,Similar LAs,2023/24,7899200.0,101047.0,78.17
+phonics_all,Similar LAs,2024/25,7627400.0,98323.0,77.57
+phonics_all,Similar LAs,2025/26,6825500.0,85741.0,79.61
+phonics_fsm,Opportunity Areas (6),2011/12,234200.0,5476.0,42.77
+phonics_fsm,Opportunity Areas (6),2012/13,299000.0,5658.0,52.85
+phonics_fsm,Opportunity Areas (6),2013/14,342300.0,5855.0,58.46
+phonics_fsm,Opportunity Areas (6),2014/15,312500.0,4980.0,62.75
+phonics_fsm,Opportunity Areas (6),2015/16,295400.0,4352.0,67.88
+phonics_fsm,Opportunity Areas (6),2016/17,303300.0,4383.0,69.2
+phonics_fsm,Opportunity Areas (6),2017/18,300200.0,4314.0,69.59
+phonics_fsm,Opportunity Areas (6),2018/19,367700.0,5056.0,72.73
+phonics_fsm,Opportunity Areas (6),2021/22,436600.0,6866.0,63.59
+phonics_fsm,Opportunity Areas (6),2022/23,450700.0,6579.0,68.51
+phonics_fsm,Opportunity Areas (6),2023/24,442200.0,6329.0,69.87
+phonics_fsm,Opportunity Areas (6),2024/25,443800.0,6383.0,69.53
+phonics_fsm,Opportunity Areas (6),2025/26,435600.0,6269.0,69.48
+phonics_fsm,Other LAs,2011/12,3522000.0,79219.0,44.46
+phonics_fsm,Other LAs,2012/13,4464000.0,79712.0,56.0
+phonics_fsm,Other LAs,2013/14,4721300.0,76449.0,61.76
+phonics_fsm,Other LAs,2014/15,4569100.0,70373.0,64.93
+phonics_fsm,Other LAs,2015/16,4181900.0,60992.0,68.56
+phonics_fsm,Other LAs,2016/17,4072700.0,59617.0,68.31
+phonics_fsm,Other LAs,2017/18,4092200.0,58595.0,69.84
+phonics_fsm,Other LAs,2018/19,4715100.0,67837.0,69.51
+phonics_fsm,Other LAs,2021/22,5733000.0,92845.0,61.75
+phonics_fsm,Other LAs,2022/23,6061500.0,91972.0,65.91
+phonics_fsm,Other LAs,2023/24,5984100.0,88316.0,67.76
+phonics_fsm,Other LAs,2024/25,5634100.0,85211.0,66.12
+phonics_fsm,Other LAs,2025/26,5750500.0,84829.0,67.79
+phonics_fsm,Similar LAs,2011/12,1285700.0,28164.0,45.65
+phonics_fsm,Similar LAs,2012/13,1618300.0,28540.0,56.7
+phonics_fsm,Similar LAs,2013/14,1731100.0,28038.0,61.74
+phonics_fsm,Similar LAs,2014/15,1741600.0,26561.0,65.57
+phonics_fsm,Similar LAs,2015/16,1676200.0,23876.0,70.2
+phonics_fsm,Similar LAs,2016/17,1693900.0,24473.0,69.22
+phonics_fsm,Similar LAs,2017/18,1723900.0,24119.0,71.47
+phonics_fsm,Similar LAs,2018/19,1904400.0,26599.0,71.6
+phonics_fsm,Similar LAs,2021/22,2125600.0,33589.0,63.28
+phonics_fsm,Similar LAs,2022/23,2295800.0,33580.0,68.37
+phonics_fsm,Similar LAs,2023/24,2247000.0,32316.0,69.53
+phonics_fsm,Similar LAs,2024/25,2206200.0,32404.0,68.08
+phonics_fsm,Similar LAs,2025/26,2018400.0,28708.0,70.31
+phonics_gap,Opportunity Areas (6),2011/12,87035.57,5476.0,15.89
+phonics_gap,Opportunity Areas (6),2012/13,86215.69,5658.0,15.24
+phonics_gap,Opportunity Areas (6),2013/14,91235.92,5855.0,15.58
+phonics_gap,Opportunity Areas (6),2014/15,68037.23,4980.0,13.66
+phonics_gap,Opportunity Areas (6),2015/16,56458.53,4352.0,12.97
+phonics_gap,Opportunity Areas (6),2016/17,52783.26,4383.0,12.04
+phonics_gap,Opportunity Areas (6),2017/18,55440.87,4314.0,12.85
+phonics_gap,Opportunity Areas (6),2018/19,49118.31,5056.0,9.71
+phonics_gap,Opportunity Areas (6),2021/22,97914.86,6866.0,14.26
+phonics_gap,Opportunity Areas (6),2022/23,80759.04,6579.0,12.28
+phonics_gap,Opportunity Areas (6),2023/24,70560.4,6329.0,11.15
+phonics_gap,Opportunity Areas (6),2024/25,73098.63,6383.0,11.45
+phonics_gap,Opportunity Areas (6),2025/26,85871.98,6269.0,13.7
+phonics_gap,Other LAs,2011/12,1378622.53,79219.0,17.4
+phonics_gap,Other LAs,2012/13,1364685.42,79712.0,17.12
+phonics_gap,Other LAs,2013/14,1215981.97,76449.0,15.91
+phonics_gap,Other LAs,2014/15,1047016.97,70373.0,14.88
+phonics_gap,Other LAs,2015/16,873980.03,60992.0,14.33
+phonics_gap,Other LAs,2016/17,910730.54,59617.0,15.28
+phonics_gap,Other LAs,2017/18,875013.78,58595.0,14.93
+phonics_gap,Other LAs,2018/19,1013334.07,67837.0,14.94
+phonics_gap,Other LAs,2021/22,1659020.69,92845.0,17.87
+phonics_gap,Other LAs,2022/23,1539187.04,91972.0,16.74
+phonics_gap,Other LAs,2023/24,1422860.64,88316.0,16.11
+phonics_gap,Other LAs,2024/25,1504583.3,85211.0,17.66
+phonics_gap,Other LAs,2025/26,1537491.62,84829.0,18.12
+phonics_gap,Similar LAs,2011/12,447458.69,28164.0,15.89
+phonics_gap,Similar LAs,2012/13,431412.52,28540.0,15.12
+phonics_gap,Similar LAs,2013/14,411444.23,28038.0,14.67
+phonics_gap,Similar LAs,2014/15,337912.64,26561.0,12.72
+phonics_gap,Similar LAs,2015/16,275356.95,23876.0,11.53
+phonics_gap,Similar LAs,2016/17,322706.2,24473.0,13.19
+phonics_gap,Similar LAs,2017/18,293456.21,24119.0,12.17
+phonics_gap,Similar LAs,2018/19,311538.89,26599.0,11.71
+phonics_gap,Similar LAs,2021/22,506762.21,33589.0,15.09
+phonics_gap,Similar LAs,2022/23,441542.57,33580.0,13.15
+phonics_gap,Similar LAs,2023/24,403796.47,32316.0,12.5
+phonics_gap,Similar LAs,2024/25,451077.52,32404.0,13.92
+phonics_gap,Similar LAs,2025/26,397945.17,28708.0,13.86
+phonics_nonfsm,Opportunity Areas (6),2011/12,951800.0,16240.0,58.61
+phonics_nonfsm,Opportunity Areas (6),2012/13,1128100.0,16601.0,67.95
+phonics_nonfsm,Opportunity Areas (6),2013/14,1302300.0,17637.0,73.84
+phonics_nonfsm,Opportunity Areas (6),2014/15,1399800.0,18401.0,76.07
+phonics_nonfsm,Opportunity Areas (6),2015/16,1563200.0,19381.0,80.66
+phonics_nonfsm,Opportunity Areas (6),2016/17,1587400.0,19576.0,81.09
+phonics_nonfsm,Opportunity Areas (6),2017/18,1588700.0,19292.0,82.35
+phonics_nonfsm,Opportunity Areas (6),2018/19,1518600.0,18408.0,82.5
+phonics_nonfsm,Opportunity Areas (6),2021/22,1248300.0,16069.0,77.68
+phonics_nonfsm,Opportunity Areas (6),2022/23,1296600.0,16036.0,80.86
+phonics_nonfsm,Opportunity Areas (6),2023/24,1281500.0,15787.0,81.17
+phonics_nonfsm,Opportunity Areas (6),2024/25,1275900.0,15751.0,81.0
+phonics_nonfsm,Opportunity Areas (6),2025/26,1244000.0,14930.0,83.32
+phonics_nonfsm,Other LAs,2011/12,22111700.0,358862.0,61.62
+phonics_nonfsm,Other LAs,2012/13,27242500.0,373870.0,72.87
+phonics_nonfsm,Other LAs,2013/14,30704600.0,396278.0,77.48
+phonics_nonfsm,Other LAs,2014/15,31957900.0,401087.0,79.68
+phonics_nonfsm,Other LAs,2015/16,34892300.0,421099.0,82.86
+phonics_nonfsm,Other LAs,2016/17,36043800.0,431083.0,83.61
+phonics_nonfsm,Other LAs,2017/18,36627900.0,431668.0,84.85
+phonics_nonfsm,Other LAs,2018/19,34670900.0,410473.0,84.47
+phonics_nonfsm,Other LAs,2021/22,30067000.0,377493.0,79.65
+phonics_nonfsm,Other LAs,2022/23,31016400.0,375195.0,82.67
+phonics_nonfsm,Other LAs,2023/24,31190300.0,371513.0,83.95
+phonics_nonfsm,Other LAs,2024/25,30388200.0,362426.0,83.85
+phonics_nonfsm,Other LAs,2025/26,30532600.0,355254.0,85.95
+phonics_nonfsm,Similar LAs,2011/12,4108400.0,66599.0,61.69
+phonics_nonfsm,Similar LAs,2012/13,4965400.0,68980.0,71.98
+phonics_nonfsm,Similar LAs,2013/14,5654200.0,73797.0,76.62
+phonics_nonfsm,Similar LAs,2014/15,5918900.0,75441.0,78.46
+phonics_nonfsm,Similar LAs,2015/16,6584800.0,80418.0,81.88
+phonics_nonfsm,Similar LAs,2016/17,6818000.0,82675.0,82.47
+phonics_nonfsm,Similar LAs,2017/18,7002200.0,83651.0,83.71
+phonics_nonfsm,Similar LAs,2018/19,6577600.0,79029.0,83.23
+phonics_nonfsm,Similar LAs,2021/22,5494700.0,69957.0,78.54
+phonics_nonfsm,Similar LAs,2022/23,5645000.0,69114.0,81.68
+phonics_nonfsm,Similar LAs,2023/24,5652200.0,68731.0,82.24
+phonics_nonfsm,Similar LAs,2024/25,5421200.0,65919.0,82.24
+phonics_nonfsm,Similar LAs,2025/26,4807100.0,57033.0,84.29

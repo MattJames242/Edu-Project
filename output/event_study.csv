@@ -1,0 +1,133 @@
+year,coef,lo,hi,outcome,control
+2015/16,-1.666,-3.385,0.054,ks2_rwm,Similar LAs
+2016/17,0.0,0.0,0.0,ks2_rwm,Similar LAs
+2017/18,0.579,-0.947,2.105,ks2_rwm,Similar LAs
+2018/19,1.795,0.533,3.058,ks2_rwm,Similar LAs
+2021/22,1.515,-1.449,4.48,ks2_rwm,Similar LAs
+2022/23,1.037,-1.545,3.619,ks2_rwm,Similar LAs
+2023/24,1.218,-2.247,4.684,ks2_rwm,Similar LAs
+2024/25,1.396,-2.185,4.977,ks2_rwm,Similar LAs
+2025/26,2.323,-1.168,5.814,ks2_rwm,Similar LAs
+2015/16,-1.862,-3.214,-0.511,ks2_rwm,All other LAs
+2016/17,0.0,0.0,0.0,ks2_rwm,All other LAs
+2017/18,1.108,-0.195,2.412,ks2_rwm,All other LAs
+2018/19,1.948,1.15,2.745,ks2_rwm,All other LAs
+2021/22,1.389,-0.94,3.718,ks2_rwm,All other LAs
+2022/23,1.077,-0.739,2.892,ks2_rwm,All other LAs
+2023/24,1.566,-1.154,4.287,ks2_rwm,All other LAs
+2024/25,1.771,-1.088,4.63,ks2_rwm,All other LAs
+2025/26,2.972,0.209,5.734,ks2_rwm,All other LAs
+2015/16,-0.308,-0.576,-0.041,ks2_read_score,Similar LAs
+2016/17,0.0,0.0,0.0,ks2_read_score,Similar LAs
+2017/18,0.035,-0.257,0.328,ks2_read_score,Similar LAs
+2018/19,0.231,-0.058,0.521,ks2_read_score,Similar LAs
+2021/22,0.176,-0.285,0.638,ks2_read_score,Similar LAs
+2022/23,0.017,-0.389,0.422,ks2_read_score,Similar LAs
+2023/24,0.162,-0.253,0.576,ks2_read_score,Similar LAs
+2024/25,0.0,-0.634,0.635,ks2_read_score,Similar LAs
+2025/26,0.226,-0.401,0.852,ks2_read_score,Similar LAs
+2015/16,-0.218,-0.446,0.011,ks2_read_score,All other LAs
+2016/17,0.0,0.0,0.0,ks2_read_score,All other LAs
+2017/18,0.322,0.08,0.563,ks2_read_score,All other LAs
+2018/19,0.448,0.282,0.613,ks2_read_score,All other LAs
+2021/22,0.548,0.235,0.862,ks2_read_score,All other LAs
+2022/23,0.216,-0.068,0.5,ks2_read_score,All other LAs
+2023/24,0.37,0.094,0.646,ks2_read_score,All other LAs
+2024/25,0.283,-0.179,0.746,ks2_read_score,All other LAs
+2025/26,0.498,0.036,0.96,ks2_read_score,All other LAs
+2015/16,-0.1,-0.352,0.153,ks2_maths_score,Similar LAs
+2016/17,0.0,0.0,0.0,ks2_maths_score,Similar LAs
+2017/18,0.071,-0.18,0.321,ks2_maths_score,Similar LAs
+2018/19,0.322,0.028,0.615,ks2_maths_score,Similar LAs
+2021/22,0.135,-0.242,0.512,ks2_maths_score,Similar LAs
+2022/23,0.098,-0.38,0.577,ks2_maths_score,Similar LAs
+2023/24,0.236,-0.312,0.785,ks2_maths_score,Similar LAs
+2024/25,0.035,-0.581,0.65,ks2_maths_score,Similar LAs
+2025/26,0.22,-0.389,0.828,ks2_maths_score,Similar LAs
+2015/16,-0.046,-0.217,0.124,ks2_maths_score,All other LAs
+2016/17,0.0,0.0,0.0,ks2_maths_score,All other LAs
+2017/18,0.114,-0.093,0.321,ks2_maths_score,All other LAs
+2018/19,0.281,0.056,0.506,ks2_maths_score,All other LAs
+2021/22,-0.087,-0.368,0.193,ks2_maths_score,All other LAs
+2022/23,-0.084,-0.427,0.258,ks2_maths_score,All other LAs
+2023/24,0.079,-0.343,0.501,ks2_maths_score,All other LAs
+2024/25,-0.102,-0.6,0.395,ks2_maths_score,All other LAs
+2025/26,0.051,-0.442,0.544,ks2_maths_score,All other LAs
+2011/12,-1.772,-4.333,0.79,phonics_all,Similar LAs
+2012/13,-2.864,-5.325,-0.403,phonics_all,Similar LAs
+2013/14,-1.98,-4.426,0.465,phonics_all,Similar LAs
+2014/15,-1.333,-3.178,0.512,phonics_all,Similar LAs
+2015/16,-0.316,-1.114,0.483,phonics_all,Similar LAs
+2016/17,0.0,0.0,0.0,phonics_all,Similar LAs
+2017/18,-0.347,-1.122,0.429,phonics_all,Similar LAs
+2018/19,0.626,-0.763,2.015,phonics_all,Similar LAs
+2021/22,0.728,-1.611,3.067,phonics_all,Similar LAs
+2022/23,0.791,-1.275,2.857,phonics_all,Similar LAs
+2023/24,0.741,-1.443,2.925,phonics_all,Similar LAs
+2024/25,0.962,-0.887,2.811,phonics_all,Similar LAs
+2025/26,0.358,-1.991,2.706,phonics_all,Similar LAs
+2011/12,-1.287,-3.538,0.964,phonics_all,All other LAs
+2012/13,-2.994,-5.177,-0.811,phonics_all,All other LAs
+2013/14,-2.138,-4.335,0.059,phonics_all,All other LAs
+2014/15,-1.404,-3.015,0.207,phonics_all,All other LAs
+2015/16,0.012,-0.472,0.496,phonics_all,All other LAs
+2016/17,0.0,0.0,0.0,phonics_all,All other LAs
+2017/18,-0.207,-0.721,0.306,phonics_all,All other LAs
+2018/19,0.825,-0.389,2.039,phonics_all,All other LAs
+2021/22,0.219,-1.7,2.138,phonics_all,All other LAs
+2022/23,0.707,-0.963,2.377,phonics_all,All other LAs
+2023/24,0.092,-1.788,1.971,phonics_all,All other LAs
+2024/25,0.229,-1.281,1.738,phonics_all,All other LAs
+2025/26,-0.231,-2.21,1.748,phonics_all,All other LAs
+2011/12,-2.533,-6.621,1.555,phonics_fsm,Similar LAs
+2012/13,-3.539,-7.609,0.531,phonics_fsm,Similar LAs
+2013/14,-2.957,-7.188,1.275,phonics_fsm,Similar LAs
+2014/15,-2.593,-5.297,0.11,phonics_fsm,Similar LAs
+2015/16,-2.178,-4.247,-0.109,phonics_fsm,Similar LAs
+2016/17,0.0,0.0,0.0,phonics_fsm,Similar LAs
+2017/18,-1.863,-4.413,0.687,phonics_fsm,Similar LAs
+2018/19,1.275,-1.642,4.191,phonics_fsm,Similar LAs
+2021/22,0.928,-3.453,5.309,phonics_fsm,Similar LAs
+2022/23,0.815,-2.572,4.202,phonics_fsm,Similar LAs
+2023/24,1.133,-3.0,5.267,phonics_fsm,Similar LAs
+2024/25,2.291,-1.098,5.681,phonics_fsm,Similar LAs
+2025/26,0.06,-4.463,4.582,phonics_fsm,Similar LAs
+2011/12,-2.182,-5.939,1.574,phonics_fsm,All other LAs
+2012/13,-3.594,-7.307,0.118,phonics_fsm,All other LAs
+2013/14,-3.598,-7.541,0.345,phonics_fsm,All other LAs
+2014/15,-2.778,-5.268,-0.288,phonics_fsm,All other LAs
+2015/16,-1.639,-3.376,0.098,phonics_fsm,All other LAs
+2016/17,0.0,0.0,0.0,phonics_fsm,All other LAs
+2017/18,-1.34,-3.553,0.874,phonics_fsm,All other LAs
+2018/19,1.953,-0.726,4.633,phonics_fsm,All other LAs
+2021/22,0.779,-3.154,4.713,phonics_fsm,All other LAs
+2022/23,1.284,-1.472,4.04,phonics_fsm,All other LAs
+2023/24,1.061,-2.643,4.766,phonics_fsm,All other LAs
+2024/25,2.4,-0.304,5.104,phonics_fsm,All other LAs
+2025/26,0.618,-3.205,4.441,phonics_fsm,All other LAs
+2011/12,0.729,-2.498,3.956,phonics_gap,Similar LAs
+2012/13,0.831,-1.99,3.653,phonics_gap,Similar LAs
+2013/14,1.733,-1.284,4.751,phonics_gap,Similar LAs
+2014/15,1.83,-0.713,4.373,phonics_gap,Similar LAs
+2015/16,2.506,0.25,4.762,phonics_gap,Similar LAs
+2016/17,0.0,0.0,0.0,phonics_gap,Similar LAs
+2017/18,1.923,-0.935,4.782,phonics_gap,Similar LAs
+2018/19,-0.88,-3.161,1.4,phonics_gap,Similar LAs
+2021/22,0.017,-3.241,3.275,phonics_gap,Similar LAs
+2022/23,-0.075,-2.26,2.109,phonics_gap,Similar LAs
+2023/24,-0.536,-3.603,2.532,phonics_gap,Similar LAs
+2024/25,-1.916,-4.805,0.973,phonics_gap,Similar LAs
+2025/26,0.277,-3.196,3.749,phonics_gap,Similar LAs
+2011/12,1.048,-1.938,4.035,phonics_gap,All other LAs
+2012/13,0.894,-1.631,3.419,phonics_gap,All other LAs
+2013/14,2.337,-0.415,5.09,phonics_gap,All other LAs
+2014/15,1.829,-0.455,4.114,phonics_gap,All other LAs
+2015/16,1.992,0.062,3.922,phonics_gap,All other LAs
+2016/17,0.0,0.0,0.0,phonics_gap,All other LAs
+2017/18,1.39,-1.191,3.972,phonics_gap,All other LAs
+2018/19,-1.594,-3.65,0.463,phonics_gap,All other LAs
+2021/22,-0.141,-3.128,2.847,phonics_gap,All other LAs
+2022/23,-0.69,-2.279,0.899,phonics_gap,All other LAs
+2023/24,-1.19,-3.931,1.551,phonics_gap,All other LAs
+2024/25,-2.559,-4.775,-0.343,phonics_gap,All other LAs
+2025/26,-0.693,-3.566,2.179,phonics_gap,All other LAs
