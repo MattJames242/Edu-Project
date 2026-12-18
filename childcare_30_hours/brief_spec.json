@@ -1,0 +1,139 @@
+{
+  "out": "Childcare_30_Hours_Brief.docx",
+  "title": "Did a head start on 30 hours free childcare improve school readiness?",
+  "subtitle": "ECOM191 project brief · data: DfE Early Years Foundation Stage Profile, council level, 2012/13–2018/19",
+  "figure": "output/figure.png",
+  "caption": "Left: % of children reaching a good level of development, weighted by children. Middle and right: event-study estimates relative to 2016/17 (pp, 95% CI). Dashed line: national rollout.",
+  "blocks": [
+    {
+      "h": "The brief"
+    },
+    {
+      "p": [
+        "From September 2017 working parents of 3–4-year-olds in England became entitled to ",
+        {
+          "t": "30 hours of free childcare",
+          "b": true
+        },
+        " a week instead of 15. Eight councils started a year early, in September 2016: York, Wigan, Staffordshire, Swindon, Portsmouth, Northumberland, Newham and Hertfordshire. The question is whether that head start improved children's development by the end of Reception (age 5). I compare the 8 early implementers with 139 other councils, with council and year fixed effects, weighted by children, and 2016/17 as the base year."
+      ]
+    },
+    {
+      "h": "Outcome and timing"
+    },
+    {
+      "p": [
+        "The Reception class of 2017/18 was in its pre-school year in 2016/17, so it is the first cohort exposed only in early-implementer areas. In 2018/19, early-implementer children could have had two years of 30 hours against one year elsewhere. The outcome is the % of children reaching a ",
+        {
+          "t": "'good level of development'",
+          "b": true
+        },
+        " (GLD), plus the communication, language and literacy measure. The profile was reformed in 2021/22, so the comparable series stops in 2018/19, which gives four pre-years."
+      ]
+    },
+    {
+      "figure": true
+    },
+    {
+      "h": "Early results"
+    },
+    {
+      "table": {
+        "widths": [
+          2800,
+          1400,
+          1450,
+          1450,
+          1500,
+          1610
+        ],
+        "rows": [
+          [
+            "Outcome",
+            "Pre-trend p",
+            "2017/18",
+            "2018/19",
+            "Placebo p (17/18)",
+            "Trend-adjusted"
+          ],
+          [
+            "Good level of development",
+            "0.67",
+            "−0.9pp",
+            "−1.2pp",
+            "0.42",
+            "+0.2 (p 0.88)"
+          ],
+          [
+            "Language and literacy",
+            "0.33",
+            "−1.1pp",
+            "−1.3pp",
+            "0.28",
+            "+0.3 (p 0.83)"
+          ]
+        ]
+      }
+    },
+    {
+      "p": [
+        "Early implementers were ahead throughout, but their lead ",
+        {
+          "t": "shrank steadily from 3.5pp in 2012/13 to 1.4pp in 2018/19",
+          "b": true
+        },
+        ". The slightly negative post-2016 estimates simply continue that convergence. Once the trend is allowed for, the effect is +0.2pp, and placebo tests with random sets of 8 councils produce estimates this large 42% of the time. There is ",
+        {
+          "t": "no sign that the head start improved school readiness",
+          "b": true
+        },
+        "."
+      ]
+    },
+    {
+      "h": "Weaknesses"
+    },
+    {
+      "bullets": [
+        [
+          {
+            "t": "Diluted treatment: ",
+            "b": true
+          },
+          "only children of working parents were eligible, and the early-implementer year was a pilot with a limited number of funded places. Most children in these councils were untreated, so any council-level effect would be tiny."
+        ],
+        [
+          {
+            "t": "One clean post year: ",
+            "b": true
+          },
+          "the national rollout in September 2017 treats every council after that."
+        ],
+        [
+          {
+            "t": "Selection: ",
+            "b": true
+          },
+          "councils applied to be early implementers, so they may differ in capacity or in how much childcare was already available."
+        ],
+        [
+          {
+            "t": "Outcome: ",
+            "b": true
+          },
+          "GLD is teacher-assessed and levelled off at about 72%. The policy's main aim was parental employment, which the profile cannot measure."
+        ]
+      ]
+    },
+    {
+      "h": "Bottom line"
+    },
+    {
+      "p": [
+        "The data are clean and simple, but the treatment is too diluted to detect anything at council level. It is only worth pursuing if you can get take-up by council, or if you switch the outcome to parental employment (for example from the Labour Force Survey)."
+      ]
+    }
+  ],
+  "fig_w": 660,
+  "fig_ratio": 0.37777777777777777
+}

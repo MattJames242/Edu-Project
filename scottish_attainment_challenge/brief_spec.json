@@ -1,0 +1,150 @@
+{
+  "out": "Scottish_Attainment_Challenge_Brief.docx",
+  "title": "Did the Scottish Attainment Challenge raise attainment? A DiD study of school leavers",
+  "subtitle": "ECOM191 project brief · data: Scottish Government school leaver statistics, council level, 2009/10–2024/25",
+  "figure": "output/figure.png",
+  "caption": "Left: % of leavers by group. Middle and right: staggered event-study estimates relative to the year before joining (pp, 95% CI). Grey band: COVID years with teacher-assessed grades.",
+  "blocks": [
+    {
+      "h": "The brief"
+    },
+    {
+      "p": [
+        "In 2015 the Scottish Government gave extra funding to nine ",
+        {
+          "t": "'Challenge Authorities'",
+          "b": true
+        },
+        " with the most deprivation, to close the poverty-related attainment gap. Glasgow, Dundee, Inverclyde, West Dunbartonshire, North Ayrshire, Clackmannanshire and North Lanarkshire joined in 2015/16, and East Ayrshire and Renfrewshire in 2016/17. I compare them with the other 23 councils. The design is a staggered event study (years since joining) with council and year fixed effects, weighted by leavers, plus placebo tests that give the treatment to 9 random councils."
+      ]
+    },
+    {
+      "h": "Why school leavers"
+    },
+    {
+      "p": [
+        "Leaver attainment is published for every council from 2009/10, which gives six years before the policy. The most-deprived breakdown starts in 2012/13. The outcomes are: % of leavers with at least one pass at SCQF Level 5 (National 5) and at Level 6 (Higher); the Level 5 rate for the most deprived 20%; and % of leavers in a positive destination."
+      ]
+    },
+    {
+      "figure": true
+    },
+    {
+      "h": "Early results"
+    },
+    {
+      "table": {
+        "widths": [
+          2700,
+          1700,
+          1300,
+          1150,
+          1600,
+          1560
+        ],
+        "rows": [
+          [
+            "Outcome",
+            "Pre-trend p",
+            "2015–18",
+            "Placebo p",
+            "Trend-adjusted",
+            "2021 on"
+          ],
+          [
+            "Level 6 (Higher), %",
+            "0.03 (0.23 from 2012)",
+            "+2.1pp",
+            "0.003",
+            "+0.4 (p 0.67)",
+            "+3.1pp"
+          ],
+          [
+            "Level 5 (National 5), %",
+            "<0.001 (0.30 from 2012)",
+            "+1.1pp",
+            "0.13",
+            "−1.2 (p 0.09)",
+            "+1.3pp"
+          ],
+          [
+            "Level 5, most deprived 20%",
+            "0.35",
+            "−1.8pp",
+            "0.35",
+            "−2.2 (p 0.08)",
+            "−1.3pp"
+          ],
+          [
+            "Positive destination, %",
+            "0.02",
+            "−0.2pp",
+            "0.75",
+            "−0.2 (p 0.71)",
+            "+1.0pp"
+          ]
+        ]
+      }
+    },
+    {
+      "p": [
+        "Higher passes rose ",
+        {
+          "t": "about 2pp more in the Challenge Authorities",
+          "b": true
+        },
+        " after 2015, growing to about 3pp, and no random set of 9 councils came close (placebo p = 0.003). But the Challenge Authorities were already closing the gap before 2015. Once that is allowed for, by adding a trend or starting in 2012, the gain shrinks to +0.4 to +1.1pp and is not significant. For the most deprived pupils, the stated target, there is ",
+        {
+          "t": "no gain",
+          "b": true
+        },
+        ". Positive destinations show no effect."
+      ]
+    },
+    {
+      "h": "Weaknesses"
+    },
+    {
+      "bullets": [
+        [
+          {
+            "t": "Qualification reform: ",
+            "b": true
+          },
+          "National 5 replaced Standard Grades in 2013/14, and the new Higher arrived in 2014/15, just before the policy. If the switch affected deprived councils differently, it confounds the estimate. This is why the Level 5 pre-trend fails."
+        ],
+        [
+          {
+            "t": "Contamination: ",
+            "b": true
+          },
+          "Pupil Equity Funding gave every school money per FSM pupil from 2017/18, and from 2022/23 SAC funding went to all 32 councils."
+        ],
+        [
+          {
+            "t": "COVID: ",
+            "b": true
+          },
+          "exams were replaced by teacher judgement in 2019/20 and 2020/21, and grade inflation may have differed by area."
+        ],
+        [
+          {
+            "t": "Small sample: ",
+            "b": true
+          },
+          "9 treated councils out of 32. The leaver measure mixes S4–S6 leavers, so changes in staying-on behaviour can move it."
+        ]
+      ]
+    },
+    {
+      "h": "Bottom line"
+    },
+    {
+      "p": [
+        "This is the most promising education option. It has a positive, significant headline with a clear story, and a well-defined sensitivity to pre-trends to discuss. A deep dive should deal with the qualification reform and use the deprivation breakdown to test the policy's poverty-gap aim directly."
+      ]
+    }
+  ],
+  "fig_w": 660,
+  "fig_ratio": 0.37777777777777777
+}

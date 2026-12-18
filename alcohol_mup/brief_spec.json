@@ -1,0 +1,144 @@
+{
+  "out": "Alcohol_MUP_Brief.docx",
+  "title": "Did minimum unit pricing reduce alcohol deaths? A DiD study of Scotland and Wales",
+  "subtitle": "ECOM191 project brief · data: ONS Alcohol-specific deaths in the UK, 2001–2024 registrations",
+  "figure": "output/figure.png",
+  "caption": "Left: age-standardised death rates. Middle and right: event-study estimates, % difference from the 10 control units relative to the year before MUP (window 2011–2024).",
+  "blocks": [
+    {
+      "h": "The brief"
+    },
+    {
+      "p": [
+        "Scotland introduced a ",
+        {
+          "t": "50p minimum price per unit of alcohol",
+          "b": true
+        },
+        " on 1 May 2018, and Wales followed on 2 March 2020. England and Northern Ireland have no minimum price. The question is whether MUP reduced ",
+        {
+          "t": "alcohol-specific deaths",
+          "b": true
+        },
+        " (deaths wholly caused by alcohol, such as alcoholic liver disease). I compare each treated nation with 10 untreated units (the 9 English regions and Northern Ireland). The outcome is the age-standardised death rate in logs, with unit and year fixed effects, so effects read as % changes."
+      ]
+    },
+    {
+      "h": "Why this outcome"
+    },
+    {
+      "p": [
+        "Deaths are the policy's main target. They are defined the same way across the UK and published every year for each nation and English region back to 2001. The heaviest drinkers buy the cheapest alcohol, which a minimum price hits hardest, so this is where an effect should show up."
+      ]
+    },
+    {
+      "figure": true
+    },
+    {
+      "h": "Early results"
+    },
+    {
+      "table": {
+        "widths": [
+          3000,
+          1500,
+          1500,
+          1700,
+          2010
+        ],
+        "rows": [
+          [
+            "Comparison",
+            "Pre-trend p",
+            "Effect on deaths",
+            "Placebo p",
+            "Reading"
+          ],
+          [
+            "Scotland, 2018–19 (pre-COVID)",
+            "0.92",
+            "−7%",
+            "0.45",
+            "within placebo range"
+          ],
+          [
+            "Scotland, 2020–24",
+            "0.92",
+            "−19%",
+            "0.09",
+            "largest of all 11 units"
+          ],
+          [
+            "Wales, 2020–24",
+            "0.37",
+            "−6%",
+            "0.27",
+            "not distinguishable from 0"
+          ],
+          [
+            "Scotland, window from 2001",
+            "<0.001 (fails)",
+            "−23% / −33%",
+            "–",
+            "driven by 2001–11 catch-up"
+          ]
+        ]
+      }
+    },
+    {
+      "p": [
+        "Scotland's death rate fell relative to the comparison regions from 2019 and stayed lower, at about ",
+        {
+          "t": "19% below the counterfactual in 2020–24",
+          "b": true
+        },
+        ". That is in line with the published Public Health Scotland evaluation (about 13% fewer deaths). From 2011 to 2017 the gap was flat, so parallel trends look credible on this window. With only one treated nation, inference comes from placebo tests. No control region moved as much as Scotland, which gives p = 0.09, the smallest p-value possible with 10 controls. Wales shows a smaller fall that cannot be distinguished from zero."
+      ]
+    },
+    {
+      "h": "Weaknesses"
+    },
+    {
+      "bullets": [
+        [
+          {
+            "t": "One treated unit: ",
+            "b": true
+          },
+          "conventional standard errors are not meaningful, and placebo p-values cannot go below 0.09. Using English local authorities (also published by ONS) as controls, for example in a synthetic control, would sharpen this."
+        ],
+        [
+          {
+            "t": "COVID: ",
+            "b": true
+          },
+          "alcohol deaths surged from 2020, more in England than in Scotland. That could explain part of the 2020–24 gap, and it overlaps the whole Welsh post-period."
+        ],
+        [
+          {
+            "t": "Window choice: ",
+            "b": true
+          },
+          "between 2001 and 2011 Scotland was converging on England, so the pre-trend test fails over the full period. The result relies on starting in 2011."
+        ],
+        [
+          {
+            "t": "Other changes: ",
+            "b": true
+          },
+          "deaths lag drinking by years, other alcohol policies changed at the same time, and the 50p floor was not uprated for inflation until 2024 (to 65p), so its real bite shrank."
+        ]
+      ]
+    },
+    {
+      "h": "Bottom line"
+    },
+    {
+      "p": [
+        "This is the strongest of the four options: it is simple, the data are clean and public, and the result matches the official evaluation. To add something new, focus on Wales, which is less studied, or use local authorities as a richer control group."
+      ]
+    }
+  ],
+  "fig_w": 660,
+  "fig_ratio": 0.37777777777777777
+}
