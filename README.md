@@ -1,32 +1,35 @@
-# Opportunity Areas and early reading: a difference-in-differences study
+# ECOM191 policy evaluation ideas: difference-in-differences on UK education and health
 
-ECOM191 project. Did the 2017 Opportunity Areas (OA) programme raise Year 1 phonics pass rates,
-especially for free-school-meal (FSM) pupils?
+Five candidate projects, each with a one-page Word brief, the analysis script, the source data and
+the outputs. Each one covers the policy, why the outcome fits, parallel-trends checks, early results and weaknesses.
 
-- **Brief (one page):** [`brief/Opportunity_Areas_Phonics_Brief.docx`](brief/Opportunity_Areas_Phonics_Brief.docx)
-- **Analysis:** [`analysis/opportunity_areas_attainment.py`](analysis/opportunity_areas_attainment.py), which runs event studies for Year 1 phonics and KS2
-- **Data:** DfE Explore Education Statistics API, council level (`data/`)
-- **Results:** `output/`, which holds `pooled_did.csv`, `event_study.csv`, `rates_by_group.csv` and the charts
+| Project | Brief | Headline | Verdict |
+|---|---|---|---|
+| Minimum unit pricing for alcohol (Scotland 2018, Wales 2020) | [`alcohol_mup/Alcohol_MUP_Brief.docx`](alcohol_mup/Alcohol_MUP_Brief.docx) | Scotland's alcohol deaths about 19% below controls in 2020–24; flat pre-trend from 2011; placebo p = 0.09 (the minimum possible). Wales −6%, not significant | Strongest health option |
+| Public health grant cuts (2015/16–2019/20) | [`public_health_grant/Public_Health_Grant_Brief.docx`](public_health_grant/Public_Health_Grant_Brief.docx) | £/head cuts appear to raise drug deaths, but the dose is confounded with deprivation and the effect vanishes once deprivation trends are controlled for. The % cut is cleaner but shows no harm | Original but hard to make credible |
+| Scottish Attainment Challenge (2015) | [`scottish_attainment_challenge/Scottish_Attainment_Challenge_Brief.docx`](scottish_attainment_challenge/Scottish_Attainment_Challenge_Brief.docx) | Higher passes +2pp in Challenge Authorities (placebo p = 0.003), but sensitive to pre-trends and the qualification reform; no gain for the most deprived pupils | Most promising education option |
+| 30 hours childcare early implementers (2016) | [`childcare_30_hours/Childcare_30_Hours_Brief.docx`](childcare_30_hours/Childcare_30_Hours_Brief.docx) | No effect on school readiness; early implementers' lead was already shrinking | Treatment too diluted |
+| Opportunity Areas and Year 1 phonics (2017) | [`opportunity_areas_phonics/brief/Opportunity_Areas_Phonics_Brief.docx`](opportunity_areas_phonics/brief/Opportunity_Areas_Phonics_Brief.docx) | Small positive point estimates (+0.5–1.5pp), not distinguishable from earlier convergence | Honest null result |
 
-## Design
-The treated group is the six OAs that are whole councils: Blackpool, Bradford, Derby, Doncaster, Oldham and Stoke-on-Trent.
-They are compared with 26 similar urban councils with high FSM shares, and separately with 130 other councils.
-The model has council and year fixed effects, is weighted by pupils, uses standard errors clustered by council and takes 2016/17 as the base year.
-Extra checks: randomisation inference using 500 random sets of six councils, and, for phonics, a trend-adjusted DiD.
+## Layout
+Each project folder holds:
+- `analysis.py`: the event study, pooled DiD, placebo and robustness checks, and the chart.
+- `data/`: the source files (DfE, ONS, Scottish Government, DHSC, OHID Fingertips) and the cleaned panel.
+- `output/`: `results.json`, the event-study CSVs and `figure.png`.
+- `brief_spec.json`: the text of the brief. `common/make_brief.js` turns it into the Word file.
 
-## Headline (Year 1 phonics, against similar councils)
-| Outcome | Pre-trend p | Early effect 2017/18–18/19 | Placebo-test p | Trend-adjusted |
-|---|---|---|---|---|
-| % passing, all pupils | 0.30 | +1.5pp | 0.13 | +0.3 (p 0.75) |
-| % passing, FSM pupils | 0.23 | +2.2pp | 0.11 | +0.9 (p 0.59) |
-| Gap between FSM pupils and others | 0.02 | −0.8pp | 0.30 | −0.6 (p 0.68) |
-
-A small positive effect of about 0.5–1.5pp is plausible, but it cannot be distinguished from the catch-up
-that was already under way before 2017. With only six treated councils, the smallest effect the design can detect is about 2.5pp.
+`common/did.py` holds the shared code: event studies (binary, staggered and continuous dose), pooled DiD, randomisation inference and chart style.
 
 ## Reproduce
 ```
-pip install pandas numpy statsmodels matplotlib
-python3 analysis/opportunity_areas_attainment.py
+pip install pandas numpy statsmodels matplotlib openpyxl
+python3 alcohol_mup/analysis.py                         # likewise for the other folders
+node common/make_brief.js alcohol_mup/brief_spec.json   # needs: npm install docx
 ```
-The data files are cached in `data/`, so the script runs offline. Delete them to download fresh copies from the API.
+
+## Data sources
+- ONS, *Alcohol-specific deaths in the UK* (2024 registrations)
+- DHSC, public health grant allocations 2016/17 and 2019/20 (gov.uk)
+- OHID Fingertips: smoking prevalence (92443), under-18 conceptions (20401), drug misuse deaths (92432), IMD 2019 (93553)
+- Scottish Government, *Summary Statistics for Attainment and Initial Leaver Destinations* (2026 supplementary tables)
+- DfE, Early Years Foundation Stage Profile underlying data 2013–2019; KS2 and phonics via the Explore Education Statistics API
